@@ -1,0 +1,5 @@
+<div class="input-group mb-3">
+  <input type="text" class="form-control" placeholder="Enter new task"
+         [(ngModel)]="newTask" (keyup.enter)="addTask()">
+  <button class="btn btn-primary" (click)="addTask()">Add</button>
+</div>

@@ -1,0 +1,11 @@
+<div class="container mt-5 p-4 border rounded shadow-lg bg-light" style="max-width: 500px;">
+  <h2 class="text-center text-primary mb-4">To-Do App</h2>
+
+  <app-todo-form (taskAdded)="addTodo($event)"></app-todo-form>
+
+  <app-todo-list
+    [todos]="todos"
+    (taskDeleted)="deleteTodo($event)"
+    (taskToggled)="toggleComplete($event)">
+  </app-todo-list>
+</div>
